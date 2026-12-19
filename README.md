@@ -1,15 +1,21 @@
 # Foodiee (`app_development_1`)
 
-A Flutter mobile and web app showcasing a food menu card UI.
+A Flutter mobile and web app showcasing a scrollable food menu UI.
 
 ## Current Features
 
 - Centered **Foodiee** app bar with a deep crimson background (`#600106`) and light title text (`#F6F7F7`).
 - Burnt-orange screen background (`#A73102`).
-- Styled white menu item card with rounded corners (`10px`) and a soft blue drop shadow (`#600895D1`), currently displaying:
-  - **South Indian Meals**
-  - *All South Indian Type Dishes*
-  - **Rs.140**
+- Scrollable `ListView` of 6 styled white menu cards with rounded corners (`10px`) and a soft blue drop shadow (`#600895D1`):
+
+  | Item | Description | Price |
+  | --- | --- | --- |
+  | **South Indian Meals** | All South Indian Type Dishes | Rs.140 |
+  | **North Indian Meals** | All North Indian Type Dishes | Rs.180 |
+  | **Continental Dishes** | All Continental Type Dishes | Rs.320 |
+  | **Chinese Meals** | All Chinese Type Dishes | Rs.240 |
+  | **Korean Meals** | All Korean Type Dishes | Rs.190 |
+  | **Italian Meals** | All Italian Type Dishes | Rs.250 |
 
 ## Supported Platforms
 
@@ -81,5 +87,6 @@ From `pubspec.yaml` (`version: 0.1.0+1`):
 
 - Platform labels and IDs still use Flutter template defaults (`app_development_1`, `App Development 1`, and `com.example.app_development_1`).
 - Release builds on Android currently use the debug signing config (`android/app/build.gradle.kts`).
+- The 6 menu cards are currently duplicated inline inside `main()` with a fixed `height: 100` (`lib/main.dart`).
 - No automated widget or unit tests (`test/`) are currently included.
 
